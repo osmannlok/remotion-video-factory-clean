@@ -1,0 +1,11 @@
+{
+  "title": "Yapay Zekâ: Geleceği Şekillendiren Güç",
+  "language": "tr",
+  "scenes": [
+    { "title": "Yeni Bir Çağ", "narration": "Yapay zekâ, hayatımızı sessizce yeniden yazıyor.", "visual": "futuristic city skyline at night, glowing neural network lines in the sky", "searchQuery": "futuristic city night", "onScreenText": "Yeni Bir Çağ" },
+    { "title": "Öğrenen Makineler", "narration": "Makineler artık verilerden öğreniyor, örüntüleri buluyor ve kararlar önerebiliyor.", "visual": "glowing circuit brain made of light, dark background", "searchQuery": "artificial intelligence brain", "onScreenText": "Öğrenen Makineler" },
+    { "title": "Her Alanda", "narration": "Sağlıktan eğitime, ulaşımdan sanata kadar pek çok alanda insanlara yardım ediyor.", "visual": "doctor and robot hand reviewing holographic data", "searchQuery": "technology healthcare", "onScreenText": "Her Alanda" },
+    { "title": "Sorumluluk", "narration": "Ama güçlü araçlar sorumluluk ister: şeffaflık, adalet ve güvenlik hep birlikte düşünülmeli.", "visual": "balance scale with glowing digital light, dramatic", "searchQuery": "balance scale technology", "onScreenText": "Sorumluluk" },
+    { "title": "Gelecek Bizim", "narration": "Gelecek, teknolojiyi bilinçle kullananların olacak.", "visual": "sunrise over horizon with digital particles, hopeful", "searchQuery": "sunrise future", "onScreenText": "Gelecek Bizim" }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "music-7696b844",
+      "type": "music",
+      "file": "music/music-7696b844.wav",
+      "title": "Ambiyans (calm)",
+      "author": "Remotion Video Factory (üretilmiş)",
+      "mood": "calm",
+      "durationSec": 62.7,
+      "sha256": "7696b844098f674f82eb640599cccf2cc9e53697437de42cb2e816567fa4756b",
+      "license": {
+        "id": "generated-cc0",
+        "name": "Bu sistem tarafından üretildi (CC0)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "sourceUrl": "",
+      "attributionText": "",
+      "addedAt": "2026-12-05T20:13:02.392Z"
+    },
+    {
+      "id": "sfx-6433cfab",
+      "type": "sfx",
+      "file": "sfx/sfx-6433cfab.wav",
+      "title": "whoosh",
+      "author": "Remotion Video Factory (üretilmiş)",
+      "mood": "whoosh",
+      "durationSec": 0.8,
+      "sha256": "6433cfabc83a32fa1ef299f8e05a8c84476dfe12ade850f95bd29fd654b6d10a",
+      "license": {
+        "id": "generated-cc0",
+        "name": "Bu sistem tarafından üretildi (CC0)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "sourceUrl": "",
+      "attributionText": "",
+      "addedAt": "2026-12-06T10:03:56.159Z"
+    },
+    {
+      "id": "sfx-ec457622",
+      "type": "sfx",
+      "file": "sfx/sfx-ec457622.wav",
+      "title": "hit",
+      "author": "Remotion Video Factory (üretilmiş)",
+      "mood": "hit",
+      "durationSec": 0.6,
+      "sha256": "ec4576224af1cda1bc13a3e9a3d265b9034bc8fcd37048a92898125c023732a4",
+      "license": {
+        "id": "generated-cc0",
+        "name": "Bu sistem tarafından üretildi (CC0)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "sourceUrl": "",
+      "attributionText": "",
+      "addedAt": "2026-12-06T10:03:56.594Z"
+    },
+    {
+      "id": "music-12ee10d9",
+      "type": "music",
+      "file": "music/music-12ee10d9.wav",
+      "title": "Ambiyans (upbeat)",
+      "author": "Remotion Video Factory (üretilmiş)",
+      "mood": "upbeat",
+      "durationSec": 62.7,
+      "sha256": "12ee10d98b50298a9284e207f773ba0055551f31ea49b609d6ffdc2773b1815a",
+      "license": {
+        "id": "generated-cc0",
+        "name": "Bu sistem tarafından üretildi (CC0)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "sourceUrl": "",
+      "attributionText": "",
+      "addedAt": "2026-12-06T10:06:51.122Z"
+    }
+  ]
+}

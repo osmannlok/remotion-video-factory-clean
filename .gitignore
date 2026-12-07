@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+projects/*
+!projects/.gitkeep
+.remotion/
+out/
+*.log
+.DS_Store
+# Piper ses modelleri ve indirilen büyük dosyalar
+models/
+# Medya kütüphanesi: katalog izlenir, ikili dosyalar izlenmez
+media-library/music/*
+media-library/sfx/*
+!media-library/music/.gitkeep
+!media-library/sfx/.gitkeep
